@@ -84,36 +84,12 @@ A web-based application developed for managing corporate transportation services
 - Uses a database to manage transportation-related records.
 - **Technologies:** HTML, CSS, JavaScript, MySQL, XAMPP.
 
-### 3. ResponAI – Emergency Call Prioritization
-
-A final-year project exploring multimodal AI for emergency call priority classification.
-
-- Focuses on voice stress analysis for emergency call assessment.
-- Explores AI-assisted emergency prioritization.
-- Keeps human verification in the final decision-making process.
-
-### 4. AllerScan – Research Project
+### 3. AllerScan – Research Project
 
 An academic research project published through IEEE Xplore.
 
 - Research focused on allergy-related scanning and analysis.
 - **Publication:** [View IEEE Xplore Paper](https://ieeexplore.ieee.org/document/11336114)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
 
 ---
 
