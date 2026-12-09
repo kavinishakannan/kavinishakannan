@@ -67,21 +67,6 @@ I am a Computer Science and Engineering undergraduate specializing in **Artifici
 
 </div>
 
-**Core Computer Science:**
-
-<img src="https://img.shields.io/badge/Data_Structures-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/OOP-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/DBMS-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Operating_Systems-0D9488?style=flat-square"/>
-
-**Additional Tools:**
-
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square"/>
-
----
-
 ## 🚀 Projects
 
 <table>
