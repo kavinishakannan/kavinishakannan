@@ -1,67 +1,106 @@
 
-<h1 align="center">Hi 👋, I'm Kavinisha K</h1>
+<div align="center">
 
-<h3 align="center">Aspiring Software Engineer | Java | Python | SQL | AI & ML</h3>
+# KAVINISHA K
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Passionate+Software+Developer;Learning+and+Building+Every+Day;Turning+Ideas+into+Solutions" />
-</p>
+### Aspiring Software Engineer | Backend & Software Development
+
+Building practical solutions. Learning continuously. Growing through code.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/kavi-nisha-a79335290/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/kavinishakannan">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:kavinishakannanit@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-### 👩‍💻 About Me
+## About Me
 
-- 🎓 CSE (AI & ML) undergraduate, graduating in 2027.
-- 💻 Interested in Software Engineering and Backend Development.
-- 🌱 Currently strengthening Java, SQL and Data Structures.
-- 🚀 Enjoy building practical software applications.
-- 🎯 Focused on continuous learning and problem-solving.
+I'm a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning, graduating in 2027.
 
-### 🛠️ Tech Stack
+I enjoy developing software applications, solving programming problems, and exploring technologies that turn ideas into practical solutions.
 
-**Programming Languages**
+- 🎓 B.E. Computer Science and Engineering (AI & ML)
+- 💻 Interested in Software Engineering and Backend Development
+- 🌱 Currently improving Java, SQL and problem-solving skills
+- 🔍 Interested in building reliable and user-focused applications
+- 🚀 Always learning, experimenting and building
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+---
 
-**Web Technologies**
+## Technical Skills
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, SQL |
+| Web Development | HTML, CSS, JavaScript |
+| Database | MySQL |
+| Core CS | OOP, DBMS, Operating Systems, Data Structures |
+| Tools | Git, GitHub, VS Code, Arduino IDE |
+| Platforms | XAMPP, ESP32 |
 
-**Tools & Database**
+---
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+## Featured Projects
 
-### 🚀 Featured Projects
+### 01. Exam Guide Bot
+A student-focused learning resource platform featuring student and admin dashboards, semester materials, previous-year question papers and learning resources.
 
-- **Exam Guide Bot** – A student resource platform with student and admin dashboards, semester materials and learning resources.
-- **Cab Management System** – A web-based application for cab management.
-- **AllerScan** – Research project published in IEEE Xplore.
+**Technologies:** HTML, CSS, JavaScript, MySQL
 
-### 📊 GitHub Statistics
+### 02. Cab Management System
+A web-based application designed to organise and manage cab-related operations.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight" height="165"/>
-</p>
+**Technologies:** HTML, CSS, JavaScript, MySQL, XAMPP
 
-### 🤝 Connect With Me
+### 03. ResponAI
+A multimodal AI-based emergency call prioritisation project exploring voice stress analysis to support emergency call assessment.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kavi-nisha-a79335290/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/kavinishakannan">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+**Technologies:** Python, AI/ML, Speech Processing, React
 
-<p align="center">
-  <i>Building my skills, one project at a time. ✨</i>
-</p>
+### 04. AllerScan
+Research project focused on allergy-related scanning and analysis, with a paper published in IEEE Xplore.
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## Beyond Coding
+
+- 📚 Exploring new technologies and software engineering concepts
+- 🧩 Practising programming and problem-solving
+- 🌏 Learning Japanese
+- 🤝 Interested in collaboration and continuous improvement
+
+---
+
+<div align="center">
+
+### "Great software is built one thoughtful solution at a time."
+
+Thanks for visiting my profile! 
+
+<img src="https://komarev.com/ghpvc/?username=kavinishakannan&style=flat-square&color=2563eb&label=PROFILE+VIEWS" />
+
+</div>
