@@ -1,22 +1,32 @@
-&#x20;\<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=250&pause=1200&color=2563EB&center=true&vCenter=true&width=800&height=100&lines=KAVINISHA+K](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=48\&duration=250\&pause=1200\&color=2563EB\&center=true\&vCenter=true\&width=800\&height=100\&lines=KAVINISHA+K)" alt="KAVINISHA K" />
+<div align="center">
 
-### Aspiring Software Engineer | Java | Python | SQL
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=200&pause=1500&color=2563EB&center=true&vCenter=true&width=900&height=100&lines=KAVINISHA+K" alt="KAVINISHA K" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:2563EB,100:06B6D4&height=8](https://capsule-render.vercel.app/api?type=rect\&color=0:312E81,50:2563EB,100:06B6D4\&height=8)" width="100%"/>
+<h3>Aspiring Software Engineer | Java | Python | SQL</h3>
 
-### Hi there! 👋 Welcome to my GitHub
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:2563EB,100:06B6D4&height=8" width="100%"/>
 
-**Building | Learning | Innovating**
+<h3>Hi there! 👋 Welcome to my GitHub</h3>
 
-\<a href="[https://www.linkedin.com/in/kavi-nisha-a79335290/](https://www.linkedin.com/in/kavi-nisha-a79335290/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:kavinishakannanit\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://github.com/kavinishakannan](https://github.com/kavinishakannan)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<b>Building | Learning | Innovating</b>
+<br/><br/>
 
-\</div>
+<a href="https://www.linkedin.com/in/kavi-nisha-a79335290/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:kavinishakannanit@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/kavinishakannan">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-\<img align="right" alt="Coding" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ## 💜 About Me
 
@@ -30,27 +40,27 @@
 
 🔍 Enjoy exploring new technologies and developing user-focused solutions.
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<div align="center">
+<div align="center">
 
 ### 💻 Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" />
+<img src="https://skillicons.dev/icons?i=java,python,js" />
 
 ### 🌐 Web Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
+<img src="https://skillicons.dev/icons?i=html,css" />
 
 ### ⚙️ Tools & Platforms
 
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,arduino](https://skillicons.dev/icons?i=mysql,git,github,vscode,arduino)" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,arduino" />
 
-\</div>
+</div>
 
 **Core Concepts:** Object-Oriented Programming (OOP), Data Structures, DBMS, Operating Systems.
 
@@ -60,60 +70,64 @@
 
 ## 🚀 Featured Projects
 
-\<table> \<tr> \<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
-### 📚 Exam Guide Bot
+<h3>📚 Exam Guide Bot</h3>
 
 Student resource platform with student/admin dashboards, semester materials and previous-year question papers.
 
-**Stack:** HTML · CSS · JavaScript · MySQL
+<b>Stack:</b> HTML · CSS · JavaScript · MySQL
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
-### 🚕 Cab Management System
+<h3>🚕 Cab Management System</h3>
 
 Web-based corporate transportation management application.
 
-**Stack:** HTML · CSS · JavaScript · MySQL
+<b>Stack:</b> HTML · CSS · JavaScript · MySQL
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-### 🚨 ResponAI
+<h3>🚨 ResponAI</h3>
 
 Multimodal AI project exploring voice stress analysis for emergency call prioritisation.
 
-**Stack:** Python · AI/ML · Speech Processing
+<b>Focus:</b> AI-based voice analysis and emergency prioritisation.
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
-### 🔬 AllerScan
+<h3>🔬 AllerScan</h3>
 
 Research project focused on allergy-related scanning and analysis.
 
-**Publication:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11336114)
+<b>Publication:</b> <a href="https://ieeexplore.ieee.org/document/11336114">IEEE Xplore</a>
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kavinishakannan\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true"/>
 
-\<br/>
+<br/><br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kavinishakannan\&theme=tokyonight\&hide_border=true)"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true"/>
 
-\</div>
+</div>
 
 ---
 
@@ -126,14 +140,18 @@ Research project focused on allergy-related scanning and analysis.
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### ✨ "Dream. Develop. Deliver."
+<h3>✨ "Dream. Develop. Deliver."</h3>
 
-**Thanks for visiting my profile!**
+<b>Thanks for visiting my profile!</b>
 
-\<img src="[https://komarev.com/ghpvc/?username=kavinishakannan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=kavinishakannan\&label=PROFILE%20VIEWS\&color=8B5CF6\&style=for-the-badge)"/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:312E81&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:2563EB,100:312E81\&height=100\&section=footer)" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=kavinishakannan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
 
-\</div>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:312E81&height=100&section=footer" width="100%"/>
+
+</div>
