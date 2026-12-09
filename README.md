@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=200&pause=1500&color=2563EB&center=true&vCenter=true&width=900&height=100&lines=KAVINISHA+K" alt="KAVINISHA K" />
