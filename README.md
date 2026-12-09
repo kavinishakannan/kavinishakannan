@@ -1,92 +1,122 @@
- <div align="center">
-
-# KAVINISHA K
-
-### Aspiring Software Engineer | Java | Python | SQL | Backend Development
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:6D28D9,100:0891B2&height=8" width="100%" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavi-nisha-a79335290/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavinishakannan)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavinishakannanit@gmail.com)
-
-</div>
-
-## 👩‍💻 About Me
-
-Hello! I'm **Kavinisha**, a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning, graduating in 2027.
-
-- 🎓 B.E. Computer Science and Engineering (AI & ML)
-- 💻 Interested in Software Engineering, Backend Development and Problem Solving.
-- 🌱 Currently strengthening my skills in Java, SQL and Data Structures.
-- 🛠️ Enjoy building practical applications and learning new technologies.
-- 🎯 Aspiring to become a Software Engineer.
-
----
-
-## 🧰 Technical Skills
 
 <div align="center">
 
-### Programming Languages
-<img src="https://skillicons.dev/icons?i=java,python,js" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:312E81,50:2563EB,100:06B6D4&text=KAVINISHA%20K&fontSize=55&fontColor=FFFFFF&fontAlignY=45&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%7C%20Python%20%7C%20SQL&descSize=16&descAlignY=65&animation=fadeIn" width="100%"/>
 
-### Web Technologies
-<img src="https://skillicons.dev/icons?i=html,css" />
+### Hi there! 👋 Welcome to my GitHub
 
-### Database & Tools
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,arduino" />
+**Building | Learning | Innovating**
+
+<a href="https://www.linkedin.com/in/kavi-nisha-a79335290/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:kavinishakannanit@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+<a href="https://github.com/kavinishakannan">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
 
-**Core Concepts:** Object-Oriented Programming (OOP), Data Structures, DBMS, Operating Systems.
+---
 
-**Additional Tools:** XAMPP, Arduino IDE, ESP32.
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+## 💜 About Me
+
+🎓 CSE (Artificial Intelligence & Machine Learning) undergraduate, graduating in 2027.
+
+💻 Aspiring Software Engineer passionate about building practical applications.
+
+🚀 Interested in Backend Development and Software Engineering.
+
+🌱 Currently strengthening Java, SQL and problem-solving.
+
+🔍 Enjoy exploring new technologies and developing user-focused solutions.
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,mysql,js" />
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css" />
+
+### ⚙️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Exam Guide Bot
-An academic resource management platform designed to help students access learning materials easily.
+<table>
+<tr>
+<td width="50%">
 
-- Student and Admin dashboards.
-- Semester-wise study materials and previous-year question papers.
-- YouTube learning resources and announcements.
-- **Technologies:** HTML, CSS, JavaScript, MySQL.
+### 📚 Exam Guide Bot
 
-### 2. Cab Management System
-A web-based application developed to manage corporate transportation services.
+Student resource platform with student/admin dashboards, semester materials and previous-year question papers.
 
-- Organizes cab and transportation-related information.
-- Provides a structured interface for managing records.
-- **Technologies:** HTML, CSS, JavaScript, MySQL, XAMPP.
+**Stack:** HTML · CSS · JavaScript · MySQL
 
-### 3. ResponAI
-A final-year project focused on multimodal AI-based emergency call priority classification.
+</td>
+<td width="50%">
 
-- Explores voice-based stress analysis for emergency call assessment.
-- Focuses on supporting emergency prioritization through AI.
-- Designed with human verification of the final priority.
-- **Technologies:** Refer to the project repository for the currently implemented stack.
+### 🚕 Cab Management System
 
-### 4. AllerScan
-An academic research project focused on allergy-related analysis and detection.
+Web-based corporate transportation management application.
 
-- Published research work in IEEE Xplore.
-- **Publication:** [View IEEE Paper](https://ieeexplore.ieee.org/document/11336114)
+**Stack:** HTML · CSS · JavaScript · MySQL
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🚨 ResponAI
+
+Multimodal AI project exploring voice stress analysis for emergency call prioritisation.
+
+**Stack:** Python · AI/ML · Speech Processing
+
+</td>
+<td width="50%">
+
+### 🔬 AllerScan
+
+Research project focused on allergy-related scanning and analysis.
+
+**Publication:** IEEE Xplore
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kavinishakannan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinishakannan&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true" />
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=kavinishakannan&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -94,16 +124,21 @@ An academic research project focused on allergy-related analysis and detection.
 
 ## 🌱 Beyond Coding
 
-- 🇯🇵 Learning Japanese.
-- 📚 Exploring new technologies and improving technical skills.
-- 💡 Interested in building useful software solutions.
+- 📖 Exploring software engineering concepts
+- 🧩 Practising Java and problem-solving
+- 🌏 Learning Japanese
+- 🤝 Interested in collaboration and continuous learning
 
 ---
 
 <div align="center">
 
-### "Building skills today, creating solutions for tomorrow."
+### ✨ "Dream. Develop. Deliver."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:6D28D9,100:0891B2&height=100&section=footer" width="100%" />
+**Thanks for visiting my profile!**
+
+<img src="https://komarev.com/ghpvc/?username=kavinishakannan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:312E81&height=100&section=footer"/>
 
 </div>
